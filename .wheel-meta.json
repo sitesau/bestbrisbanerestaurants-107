@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1013,
+  "structure": "umbrella",
+  "slug": "bestbrisbanerestaurants-107",
+  "project": "restaurants-brisbane-what-to-expect-a832d09216c99c0c51369678023",
+  "parent_t1_ref": "bestbrisbanerestaurants-153",
+  "node_role": "feeder",
+  "money_target": "bestbrisbanerestaurants.com.au",
+  "primary_kw": "restaurants brisbane what to expect",
+  "intended_url": "http://restaurants-brisbane-what-to-expect-a832d09216c99c0c51369678023.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "25f0d43b41794902",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/bestbrisbanerestaurants-153/",
+      "anchor": "Restaurants Brisbane Pros and Cons: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
